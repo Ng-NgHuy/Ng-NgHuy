@@ -1,16 +1,40 @@
-## Hi there 👋
+# Nguyen Ngoc Huy
 
-<!--
-**Ng-NgHuy/Ng-NgHuy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Fresher Software Developer | .NET Backend Developer
 
-Here are some ideas to get you started:
+Software Engineering graduate from FPT University, interested in backend development and full-stack web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Currently focusing on C# and ASP.NET Core.
+- Experienced in developing RESTful APIs and web applications.
+- Familiar with Java, Spring Boot, ReactJS, and relational databases.
+- Interested in software architecture, backend systems, and application deployment.
+
+### Tech Stack
+
+**Languages:** C#, Java, JavaScript
+
+**Backend:** ASP.NET Core, Spring Boot, Entity Framework Core, RESTful API
+
+**Frontend:** ReactJS, HTML5, CSS3
+
+**Databases:** PostgreSQL, SQL Server, MySQL
+
+**Tools:** Git, GitHub, Docker, Postman
+
+### Featured Projects
+
+**ReTrade – Second-Hand Trading Platform**
+
+- ASP.NET Core, ReactJS, PostgreSQL, JWT, SignalR, Docker.
+- Live Demo: [ReTrade](https://re-trade-frontend.vercel.app)
+
+**Music Online – Music Streaming Platform**
+
+- Java, Spring Boot, JavaScript, MySQL.
+- [Backend Repository](https://github.com/huynnce180178/Music-Online-API)
+- [Frontend Repository](https://github.com/huynnce180178/Music-Online-Client)
+
+### Contact
+
+- Email: nguyenngochuy10062004@gmail.com
+- GitHub: https://github.com/Ng-NgHuy
