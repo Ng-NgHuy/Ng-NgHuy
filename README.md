@@ -63,7 +63,7 @@ A music streaming web application inspired by Spotify.
 
 ## Contact
 
-**Email:** [nguyenngochuy10062004@gmail.com](mailto:nguyenngochuy10062004@gmail.com)
+**Email:** [huyngoc1006@gmail.com](mailto:huyngoc1006@gmail.com)
 
 **GitHub:** [github.com/Ng-NgHuy](https://github.com/Ng-NgHuy)
 
