@@ -12,11 +12,11 @@ Building reliable backend systems and practical web applications.
 
 <br/>
 
-<a href="mailto:huyngoc1006@gmail.com">Email</a>
+[Email](https://mail.google.com/mail/?view=cm&to=huyngoc1006@gmail.com)
 &nbsp; · &nbsp;
-<a href="https://github.com/Ng-NgHuy">GitHub</a>
+[GitHub](https://github.com/Ng-NgHuy)
 &nbsp; · &nbsp;
-<a href="https://re-trade-frontend.vercel.app">Live Project</a>
+[Live Project](https://re-trade-frontend.vercel.app)
 
 <br/><br/>
 
@@ -63,7 +63,7 @@ A music streaming web application inspired by Spotify.
 
 ## Contact
 
-**Email:** [huyngoc1006@gmail.com](mailto:huyngoc1006@gmail.com)
+**Email:** [huyngoc1006@gmail.com](https://mail.google.com/mail/?view=cm&to=huyngoc1006@gmail.com)
 
 **GitHub:** [github.com/Ng-NgHuy](https://github.com/Ng-NgHuy)
 
