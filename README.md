@@ -12,7 +12,7 @@ Building reliable backend systems and practical web applications.
 
 <br/>
 
-<a href="mailto:nguyenngochuy10062004@gmail.com">Email</a>
+<a href="mailto:huyngoc1006@gmail.com">Email</a>
 &nbsp; · &nbsp;
 <a href="https://github.com/Ng-NgHuy">GitHub</a>
 &nbsp; · &nbsp;
